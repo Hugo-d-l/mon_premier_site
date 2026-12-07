@@ -1,0 +1,23 @@
+body {
+    background-color: #f0f0f0; /* Un gris très clair pour le fond */
+    font-family: Arial, sans-serif; /* Une police plus moderne */
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+    border-bottom: 2px solid darkblue;
+}
+
+p {
+    color: #333;
+    line-height: 1.6; /* On espace un peu les lignes pour la lisibilité */
+}
+
+#menu {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
