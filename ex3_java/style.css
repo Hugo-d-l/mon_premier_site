@@ -1,13 +1,12 @@
-html, body {
 body{
     text-align: center;    
 }
-html{
-    color : rgb(60, 179, 113);
+#html{
+    color : MediumSeaGreen;
 }
-css{
+#css{
     color : darkorange;
 }
-javascript{
+#javascript{
     color : tomato;
 }
